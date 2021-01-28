@@ -2,11 +2,11 @@
 
 Our early plans were very basic, helping us to get an idea of the final look of the app.  
 
-![early loading page](https://imgur.com/QJhSLhd)
+![early loading page](https://i.imgur.com/QJhSLhd.png)
 
-![early picker page](https://imgur.com/rq7q5Rs)
+![early picker page](https://i.imgur.com/rq7q5Rs.png)
 
-![early picker page button pressed](https://imgur.com/2KMHVBH)
+![early picker page button pressed](https://i.imgur.com/2KMHVBH.png)
 
 
 ## Later planning
@@ -15,7 +15,7 @@ After we had implemented the most core functionality, we went back to the drawin
 
 ### Process diagram
 
-![process diagram](https://imgur.com/a/a4I4euR)
+![process diagram](https://i.imgur.com/LJ6nbcz.png)
 
 ### App screen plans
 
