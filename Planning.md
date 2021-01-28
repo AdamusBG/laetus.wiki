@@ -19,7 +19,7 @@ After we had implemented the most core functionality, we went back to the drawin
 
 ### App screen plans
 
-ON THE WAY
+<img src="https://camo.githubusercontent.com/..." data-canonical-src="https://i.imgur.com/Fhcm2rz.png" width="200" />
 
 
 
