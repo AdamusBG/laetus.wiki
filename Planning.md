@@ -13,13 +13,19 @@ Our early plans were very basic, helping us to get an idea of the final look of 
 
 After we had implemented the most core functionality, we went back to the drawing board. Planning out new features and slashing other ones.  
 
+![logo](https://i.imgur.com/qmaOfop.png)
+
 ### Process diagram
 
 ![process diagram](https://i.imgur.com/LJ6nbcz.png)
 
 ### App screen plans
 
-![logo](https://i.imgur.com/Fhcm2rz.png)
+![adding photos screen](https://i.imgur.com/felhsBd.png)
+
+![colour picker screen](https://i.imgur.com/2rJSTae.png)
+
+![colour details screen](https://i.imgur.com/6vRs2MW.png)
 
 
 
